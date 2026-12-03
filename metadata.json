@@ -1,0 +1,6 @@
+{
+  "name": "Fondo Claro",
+  "description": "Cuaderno de postulación para fondos culturales chilenos: calendario de convocatorias, plantillas editables y presupuestos en CLP para iOS y Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
